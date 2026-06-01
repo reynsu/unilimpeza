@@ -16,11 +16,11 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.0",
-    "@astrojs/preact": "^4.0.0",
-    "@astrojs/sitemap": "^3.7.2",
-    "@astrojs/vercel": "^8.2.11",
-    "astro": "^5.0.0",
+    "@astrojs/check": "^0.9.9",
+    "@astrojs/preact": "^5.1.4",
+    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/vercel": "^10.0.8",
+    "astro": "^6.4.2",
     "preact": "^10.25.0",
     "typescript": "^5.7.0"
   },
